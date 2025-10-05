@@ -1,0 +1,32 @@
+{
+  "name": "blackbox-project-hub",
+  "version": "1.0.0",
+  "description": "Static site for BLACK BOX Project Hub - Offline Voice Assistant for Seniors",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required - static HTML site'",
+    "dev": "python3 -m http.server 8000",
+    "preview": "python3 -m http.server 3000"
+  },
+  "keywords": [
+    "nvidia-jetson",
+    "voice-assistant",
+    "offline-ai",
+    "senior-friendly",
+    "tensorrt-llm",
+    "whisper",
+    "piper-tts"
+  ],
+  "author": "BLACK BOX Project Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/blackbox-project-hub.git"
+  },
+  "homepage": "https://your-domain.pages.dev",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
